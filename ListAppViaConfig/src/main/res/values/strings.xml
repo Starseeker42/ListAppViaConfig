@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Listen App Dateibasiert</string>
+    <string name="list_create">Liste erstellen</string>
+    <string name="list_view">Liste anzeigen</string>
+    <string name="back_button">Zurück</string>
+    <string name="settings_button">Einstellungen</string>
+    <string name="list_edit">Liste anpassen</string>
+    <string name="login">Anmeldung</string>
+    <string name="register">Benutzer anlegen</string>
+</resources>
