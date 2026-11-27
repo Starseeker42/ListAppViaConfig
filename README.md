@@ -1,1 +1,1 @@
-App zum dynmischen Erstellen und Anzeigen von Listen, Dateibasiert
+App zum dynamischen erstellen und anzeigen von Listen, Dateibasiert
