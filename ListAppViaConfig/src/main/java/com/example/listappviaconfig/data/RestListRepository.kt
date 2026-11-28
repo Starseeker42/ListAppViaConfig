@@ -64,8 +64,8 @@ class RestListRepository(
         val connection = connectionFactory(listsUrl)
         try {
             connection.requestMethod = "GET"
-            connection.connectTimeout = 10_000
-            connection.readTimeout = 15_000
+            connection.connectTimeout = 10000
+            connection.readTimeout = 15000
             connection.instanceFollowRedirects = false
             connection.setRequestProperty("Accept", "application/json")
             connection.addAuthHeader()
@@ -128,8 +128,8 @@ class RestListRepository(
         val connection = connectionFactory(listsUrl)
         try {
             connection.requestMethod = "GET"
-            connection.connectTimeout = 10_000
-            connection.readTimeout = 15_000
+            connection.connectTimeout = 10000
+            connection.readTimeout = 15000
             connection.instanceFollowRedirects = false
             connection.setRequestProperty("Accept", "application/json")
             connection.addAuthHeader()
@@ -163,8 +163,8 @@ class RestListRepository(
 
         try {
             connection.requestMethod = "GET"
-            connection.connectTimeout = 10_000
-            connection.readTimeout = 15_000
+            connection.connectTimeout = 10000
+            connection.readTimeout = 15000
             connection.setRequestProperty(
                 "Accept",
                 "application/json"
@@ -208,8 +208,8 @@ class RestListRepository(
 
         try {
             connection.requestMethod = "GET"
-            connection.connectTimeout = 10_000
-            connection.readTimeout = 15_000
+            connection.connectTimeout = 10000
+            connection.readTimeout = 15000
             connection.setRequestProperty(
                 "Accept",
                 "application/json"
@@ -254,8 +254,8 @@ class RestListRepository(
         try {
             connection.requestMethod = "POST"
             connection.doOutput = true
-            connection.connectTimeout = 10_000
-            connection.readTimeout = 15_000
+            connection.connectTimeout = 10000
+            connection.readTimeout = 15000
             connection.instanceFollowRedirects = false
             connection.setRequestProperty(
                 "Content-Type", "application/json; charset=utf-8"
@@ -290,8 +290,8 @@ class RestListRepository(
         try {
             connection.requestMethod = "POST"
             connection.doOutput = true
-            connection.connectTimeout = 10_000
-            connection.readTimeout = 15_000
+            connection.connectTimeout = 10000
+            connection.readTimeout = 15000
             connection.instanceFollowRedirects = false
             connection.setRequestProperty(
                 "Content-Type", "application/json; charset=utf-8"
@@ -352,8 +352,8 @@ class RestListRepository(
 
         try {
             connection.requestMethod = "GET"
-            connection.connectTimeout = 10_000
-            connection.readTimeout = 15_000
+            connection.connectTimeout = 10000
+            connection.readTimeout = 15000
             connection.instanceFollowRedirects = false
             connection.setRequestProperty("Accept", "application/json")
             connection.addAuthHeader()

@@ -33,8 +33,8 @@ class LoginRepository (
         try {
             connection.requestMethod = "POST"
             connection.doOutput = true
-            connection.connectTimeout = 10_000
-            connection.readTimeout = 15_000
+            connection.connectTimeout = 10000
+            connection.readTimeout = 15000
             connection.instanceFollowRedirects = false
 
             connection.setRequestProperty(
@@ -93,8 +93,8 @@ class LoginRepository (
         try {
             connection.requestMethod = "POST"
             connection.doOutput = true
-            connection.connectTimeout = 10_000
-            connection.readTimeout = 15_000
+            connection.connectTimeout = 10000
+            connection.readTimeout = 15000
             connection.instanceFollowRedirects = false
 
             connection.setRequestProperty(
